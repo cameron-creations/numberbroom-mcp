@@ -5,3 +5,7 @@ dist/
 .dev.vars.*
 *.log
 .DS_Store
+
+# Env files never hold committed values (shared keys come from Doppler shared/prd)
+.env
+.env.*
